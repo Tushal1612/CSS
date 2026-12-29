@@ -1,0 +1,13 @@
+div{
+    width:500px;
+    height: 200;
+    background-color: #b45b5b;
+    /* border-color: #2b2c26;
+    bprder-width: 5px;
+    border-style: solid;
+    border-height: 10px; */
+    border:2px solid #2b2c26;
+    border-left-color: #b2d409;
+    border-left: dashed;
+
+}

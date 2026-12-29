@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transform</title>
+    <style>
+        .main{
+            width: 350px;
+            height: 350px;
+            background-color: rgba(200, 0, 0, 0.5);
+            box-shadow: 10px 10px 10px 5px gray;
+            margin: auto;
+            margin-top: 100px;
+/*              
+                transform: translate(x,y);   use only one time
+                transform: translateX(0px);
+                transform: translatey(0px);
+            */
+             transform: translate(0px,0px);
+             /* 
+                skew(x,y)    deg   , rad  , turn
+                skewx()
+                skewy() 
+            */
+              transform: skew() ;
+
+            /* transform: rotatex(deg|rad);
+                 transform: rotatex(deg|rad);
+                  transform: rotatey(deg|rad);
+                   transform: rotatez(deg|rad); 
+            */
+            transform: rotatex(0deg);
+/*             
+               transform: scale(1.5);   multiple by 1.5
+                transform: scalex(1.5);
+                transform: scaley(1.5);
+           */
+           transform: scale(1);
+           
+        }
+    </style>
+</head>
+<body>
+    <div class="main"></div>
+</body>
+</html>
